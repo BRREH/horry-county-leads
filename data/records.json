@@ -1,9 +1,9 @@
 {
-  "fetched_at": "2026-12-04T07:06:28.602064",
+  "fetched_at": "2026-12-11T03:02:53.751525",
   "source": "Horry County Register of Deeds + GIS (v13)",
   "date_range": {
-    "start": "11/20/2026",
-    "end": "12/04/2026"
+    "start": "11/27/2026",
+    "end": "12/11/2026"
   },
   "total": 55,
   "with_address": 55,
